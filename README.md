@@ -1,16 +1,25 @@
-# React + Vite
+﻿# MSG Foundation 텀프로젝트
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+시스템 분석 및 설계 과목의 **MSG Foundation 케이스 스터디**를 기반으로 만든 주간 자금 계산 대시보드입니다.
 
-Currently, two official plugins are available:
+## 배포 주소
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- [https://100bee.github.io/msg-foundation/](https://100bee.github.io/msg-foundation/)
 
-## React Compiler
+## 주요 기능
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 주간 투자 수익, 운영비, 모기지 상환/보조금 기반 가용 자금 계산
+- 모기지 데이터 입력 및 주간 보조금 계산
+- 주택 승인 조건 체크리스트와 승인 이력 관리
 
-## Expanding the ESLint configuration
+## 로컬 실행 방법
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
+
+## 기술 스택
+
+- React
+- Vite
